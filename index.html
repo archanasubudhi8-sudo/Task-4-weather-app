@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>🌤️ Weather App</h1>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Enter city name">
+    <button id="searchBtn">Search</button>
+</div>
+
+<button id="unitToggle">Switch to °F</button>
+
+<div id="currentWeather"></div>
+<div id="forecast"></div>
+
+<!-- IMPORTANT: defer added -->
+<script src="js/config.js" defer></script>
+<script src="js/weatherService.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/app.js" defer></script>
+
+</body>
+</html>
